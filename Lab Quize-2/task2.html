@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Random Number Generator</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 50px;
+    }
+    input {
+      margin: 5px;
+      padding: 5px;
+      width: 80px;
+    }
+    button {
+      padding: 8px 16px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h4>Random Number Generate</h4>
+
+  <p>Minimum:</p>
+  <input type="number" id="min" value="1"><br>
+
+  <p>Maximum:</p>
+  <input type="number" id="max" value="100"><br>
+
+  <button onclick="generateRandomNumber()">Generate Random Number</button>
+
+  <h3 id="output">Click the button to generate</h3>
+
+  <button onclick="resetFields()">Reset</button>
+
+  <script type="text/javascript" src="js/task2.js"></script>
+  
+
+</body>
+</html>

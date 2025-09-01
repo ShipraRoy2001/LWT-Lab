@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Image Slider</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 40px;
+    }
+    #slideImage {
+      width: 500px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    button {
+      padding: 10px 20px;
+      margin: 20px 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body onload="showImage(0)">
+
+  <h2>Simple Image Slider</h2>
+  <img id="slideImage" src="" alt="Image Slider">
+
+  <div>
+    <button onclick="prevImage()">Previous</button>
+    <button onclick="nextImage()">Next</button>
+     <button onclick="addImage()">Add Image</button>
+  <button onclick="deleteImage()">Delete Image</button>
+  </div>
+
+  <script>
+    const images = [
+      'images/cat.jpg',
+      'images/lion.jpg',
+      'images/bird.jpg',
+      'images/nature.jpg',
+    ];
+
+    let currentIndex = 0;
+
+    function showImage(index) {
+      const img = document.getElementById('slideImage');
+      img.src = images[index];
+    }
+
+    function nextImage() {
+      currentIndex = (currentIndex + 1) % images.length;
+      showImage(currentIndex);
+    }
+
+    function prevImage() {
+      currentIndex = (currentIndex - 1 + images.length) % images.length;
+      showImage(currentIndex);
+    }
+  </script>
+
+</body>
+</html>
